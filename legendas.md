@@ -1,0 +1,139 @@
+# Aveltrim · 10 posts (1 por dia)
+
+Formato: 1080 x 1350 (retrato do feed do Instagram). As artes estão na pasta `png/`.
+Sugestão de horário: 18h (horário de Brasília). Nenhum post mostra preço.
+
+Hashtags fixas (podem ir no primeiro comentário):
+#Aveltrim #CarroEletrico #VeiculoEletrico #Eletroposto #MobilidadeEletrica #RecargaVeicular #EnergiaLimpa
+
+---
+
+## Dia 01 · Dom 29/11 · `dia-01.png` · Apresentação
+Prazer, somos a Aveltrim. ⚡🌱
+Energia que move o amanhã.
+
+Aqui você encontra:
+🔌 Recarga de carro elétrico com Pix
+🏠 Carregadores para casa, condomínio e negócio
+💻 Sistema completo para quem quer ter a própria rede de recarga
+
+Siga o perfil e acompanhe tudo sobre mobilidade elétrica.
+🌐 aveltrim.com.br · 📞 (54) 98143-4560
+
+---
+
+## Dia 02 · Seg 30/11 · `dia-02.png` · Recarga com Pix em 3 passos
+Carregar o carro elétrico ficou simples assim:
+
+1️⃣ Leia o QR Code do carregador
+2️⃣ Escolha o conector
+3️⃣ Pague com Pix e acompanhe energia e valor ao vivo pelo celular
+
+No fim, o comprovante chega na hora. Sem baixar app.
+🌐 aveltrim.com.br
+
+---
+
+## Dia 03 · Ter 01/12 · `dia-03.png` · Sem app, sem cartão
+Sem app. Sem cartão. Sem complicação. ✅
+
+✔️ Conta grátis em cerca de 1 minuto
+✔️ Você vê o valor do kWh antes de começar
+✔️ Comprovante direto no celular
+
+Recarga do jeito que deveria ser: rápida e transparente.
+🌐 aveltrim.com.br
+
+---
+
+## Dia 04 · Qua 02/12 · `dia-04.png` · Condomínios
+Morador com carro elétrico no prédio? A Aveltrim resolve. 🏢⚡
+
+Com o carregador AC Tipo 2 para condomínios:
+✔️ Cada morador paga pelo que usa
+✔️ Ideal para recarregar durante a noite
+✔️ O carregador só libera com pagamento garantido
+
+Síndico e administradora: chama a gente.
+📞 (54) 98143-4560 · 🌐 aveltrim.com.br
+
+---
+
+## Dia 05 · Qui 03/12 · `dia-05.png` · Comércios e estacionamentos
+Transforme vagas em pontos de recarga. 🅿️⚡
+
+Lojas, hotéis, restaurantes e estacionamentos que oferecem recarga atraem um público novo, e esse cliente fica mais tempo.
+
+✔️ Cobrança automática por Pix, com crédito na hora
+✔️ Tarifa por horário, definida por você
+✔️ Taxa de ociosidade para a vaga não ficar presa
+
+Quer levar recarga para o seu negócio?
+📞 (54) 98143-4560 · 🌐 aveltrim.com.br
+
+---
+
+## Dia 06 · Sex 04/12 · `dia-06.png` · Recarga rápida DC
+Para quem não pode parar. 🚗💨
+
+Carregadores DC com conector CCS2 e alta potência, para rodovias, postos e frotas:
+✔️ Mais recargas por dia na mesma vaga
+✔️ Monitoramento em tempo real
+✔️ Suporte remoto
+
+Conheça os modelos na loja.
+🛒 loja.aveltrim.com.br · 📞 (54) 98143-4560
+
+---
+
+## Dia 07 · Sáb 05/12 · `dia-07.png` · Sistema white label
+Sua rede de recarga. Com a sua marca. 💚
+
+Com o Sistema Aveltrim você opera eletropostos com o seu nome:
+🎨 Seu logo e suas cores no app, e-mails e comprovantes
+🌐 App no seu próprio domínio
+💸 Pix direto na sua conta Mercado Pago
+🗄️ Instalação e dados separados
+📊 Gestão de carregadores, clientes, relatórios e nota fiscal
+🔄 Melhorias contínuas
+
+Fale com a gente: 📞 (54) 98143-4560
+
+---
+
+## Dia 08 · Dom 06/12 · `dia-08.png` · Suporte remoto
+Cabo travado? A gente resolve à distância. 🔓
+
+Com a Aveltrim, o dono do eletroposto tem:
+✔️ Destravamento de cabo e reinício remoto
+✔️ Compatibilidade com OCPP 1.6
+✔️ Senha individual por equipamento
+✔️ Portal do proprietário com relatórios por carregador
+
+Seu ponto de recarga sempre funcionando.
+🌐 aveltrim.com.br · 📞 (54) 98143-4560
+
+---
+
+## Dia 09 · Seg 07/12 · `dia-09.png` · Calculadora
+Quanto um eletroposto pode render? 📈
+
+Use a calculadora gratuita da Aveltrim e simule em poucos cliques a receita mensal, o custo de energia e o que sobra.
+
+👉 aveltrim.com.br/calculadora
+
+Ficou com dúvida? 📞 (54) 98143-4560
+
+---
+
+## Dia 10 · Ter 08/12 · `dia-10.png` · Loja
+Seu carregador está aqui. 🔌
+
+Na Loja Aveltrim você encontra carregadores para casa, condomínio, comércio e recarga rápida.
+
+✔️ Pague com Pix ou cartão
+✔️ Pronta entrega, pré-venda e sob encomenda
+✔️ 7 dias para desistir, com frete de devolução por nossa conta
+✔️ Análise técnica gratuita
+
+🛒 loja.aveltrim.com.br · 📞 (54) 98143-4560

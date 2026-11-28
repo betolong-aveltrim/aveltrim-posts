@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<style>
+  :root{--bg:#0e1412;--bg2:#141c19;--g:#22a32c;--g2:#43c94a;--w:#f3f5f4;--mut:#a9b5b0;--line:rgba(255,255,255,.09)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1080px;height:1350px;overflow:hidden;background:var(--bg)}
+  body{font-family:"Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;color:var(--w)}
+  .post{display:none;position:relative;width:1080px;height:1350px;overflow:hidden;padding:84px 84px 0;
+    background:radial-gradient(900px 700px at 100% 0%,rgba(34,163,44,.22),transparent 60%),
+               radial-gradient(700px 600px at 0% 100%,rgba(34,163,44,.12),transparent 60%),
+               linear-gradient(180deg,var(--bg2),var(--bg))}
+  .post.on{display:block}
+  .post::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:60px 60px;mask-image:radial-gradient(800px 700px at 80% 20%,#000,transparent 75%);opacity:.5;pointer-events:none}
+  .leaf{position:absolute;right:-140px;top:-120px;width:620px;opacity:.10;pointer-events:none}
+  .z{position:relative;z-index:2}
+  .kicker{display:inline-flex;align-items:center;gap:14px;font-size:26px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--g2)}
+  .kicker::before{content:"";width:46px;height:5px;border-radius:3px;background:var(--g2)}
+  h1{font-size:92px;line-height:1.0;font-weight:900;letter-spacing:-.025em;margin-top:28px}
+  h1 em{font-style:normal;color:var(--g2)}
+  .lead{font-size:36px;line-height:1.35;color:var(--mut);margin-top:30px;max-width:860px}
+  .list{list-style:none;margin-top:48px;display:grid;gap:22px}
+  .list li{display:flex;align-items:center;gap:26px;font-size:36px;font-weight:600;line-height:1.25}
+  .ck{flex:none;width:60px;height:60px;border-radius:18px;background:rgba(67,201,74,.14);border:2px solid rgba(67,201,74,.45);display:grid;place-items:center}
+  .ck svg{width:32px;height:32px}
+  .tag{display:inline-block;margin-top:34px;padding:14px 26px;border-radius:999px;border:2px solid rgba(67,201,74,.5);font-size:26px;font-weight:700;letter-spacing:.06em;color:var(--w);background:rgba(34,163,44,.12)}
+  .foot{position:absolute;left:84px;right:84px;bottom:64px;display:flex;align-items:flex-end;justify-content:space-between;z-index:3}
+  .foot img{height:110px}
+  .foot .url{font-size:28px;font-weight:700;color:var(--w);text-align:right;line-height:1.3}
+  .foot .url small{display:block;font-size:26px;font-weight:600;color:var(--mut);letter-spacing:.04em}
+  .bar{position:absolute;left:0;right:0;bottom:0;height:14px;background:linear-gradient(90deg,var(--g),var(--g2));z-index:3}
+  .art{position:absolute;z-index:1}
+  .cards{display:grid;gap:22px;margin-top:50px}
+  .card{display:flex;align-items:center;gap:30px;padding:30px 34px;border-radius:28px;background:rgba(255,255,255,.045);border:2px solid var(--line)}
+  .num{flex:none;width:84px;height:84px;border-radius:24px;background:var(--g);display:grid;place-items:center;font-size:44px;font-weight:900;color:#fff}
+  .card b{display:block;font-size:36px;font-weight:800}
+  .card span{display:block;font-size:27px;color:var(--mut);margin-top:6px}
+  .grid6{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:50px}
+  .tile{padding:26px 28px 26px;border-radius:28px;background:rgba(255,255,255,.045);border:2px solid var(--line)}
+  .tile svg{width:54px;height:54px}
+  .tile b{display:block;font-size:33px;font-weight:800;margin-top:18px}
+  .tile span{display:block;font-size:25px;color:var(--mut);margin-top:8px;line-height:1.3}
+  .cta{display:inline-flex;align-items:center;gap:18px;margin-top:46px;padding:24px 38px;border-radius:999px;background:var(--g);font-size:34px;font-weight:800;color:#fff;box-shadow:0 18px 50px rgba(34,163,44,.35)}
+  .cta svg{width:34px;height:34px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="ck" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="#43c94a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="leafs" viewBox="0 0 200 140"><path d="M10 135C40 70 100 25 195 15c-25 40-55 75-110 85C50 108 30 120 10 135z" fill="#22a32c"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="bolt" viewBox="0 0 24 24"><path d="M13.5 2L4 14h7l-1.5 8L20 10h-7z" fill="#43c94a"/></symbol>
+  </defs>
+</svg>
+
+<!-- 01 · Apresentação -->
+<section class="post" id="p1">
+  <svg class="leaf"><use href="#leafs"/></svg>
+  <div class="z" style="text-align:center;padding-top:90px">
+    <img src="assets/icone-branco.png" style="width:400px;display:block;margin:0 auto">
+    <div class="kicker" style="margin-top:64px;display:flex;justify-content:center">Prazer, Aveltrim</div>
+    <h1 style="font-size:100px">Energia que move<br><em>o amanhã.</em></h1>
+    <p class="lead" style="margin:34px auto 0">Recarga de carro elétrico com Pix, carregadores para casa e negócio e sistema completo para redes de recarga.</p>
+    <div style="display:flex;gap:18px;justify-content:center;margin-top:46px">
+      <span class="tag" style="margin:0">Recarga</span><span class="tag" style="margin:0">Carregadores</span><span class="tag" style="margin:0">Sistema</span>
+    </div>
+  </div>
+  <div class="foot"><span></span><div class="url">aveltrim.com.br<small>Fone (54) 98143-4560</small></div></div>
+  <div class="bar"></div>
+</section>
+
+<!-- 02 · Recarga com Pix em 3 passos -->
+<section class="post" id="p2">
+  <svg class="leaf"><use href="#leafs"/></svg>
+  <div class="z">
+    <div class="kicker">Para motoristas</div>
+    <h1>Carregue com <em>Pix.</em><br>Acompanhe pelo celular.</h1>
+    <div class="cards" style="margin-top:60px">
+      <div class="card"><div class="num">1</div><div><b>Leia o QR Code</b><span>Está no próprio carregador.</span></div></div>
+      <div class="card"><div class="num">2</div><div><b>Escolha o conector</b><span>Tudo pelo navegador, sem baixar app.</span></div></div>
+      <div class="card"><div class="num">3</div><div><b>Pague com Pix</b><span>Veja energia e valor ao vivo e receba o comprovante.</span></div></div>
+    </div>
+  </div>
+  <div class="foot"><img src="assets/logo-branco.png"><div class="url">aveltrim.com.br<small>Fone (54) 98143-4560</small></div></div>
+  <div class="bar"></div>
+</section>
+
+<!-- 03 · Sem app, sem cartão -->
+<section class="post" id="p3">
+  <svg class="art" style="right:70px;top:470px;width:320px" viewBox="0 0 120 220">
+    <rect x="4" y="4" width="112" height="212" rx="18" fill="#18221e" stroke="#43c94a" stroke-width="3"/>
+    <rect x="44" y="12" width="32" height="5" rx="2.5" fill="#2c3a35"/>
+    <g transform="translate(20 40)" fill="#f3f5f4">
+      <rect x="0" y="0" width="24" height="24" rx="3"/><rect x="5" y="5" width="14" height="14" fill="#18221e"/><rect x="9" y="9" width="6" height="6"/>
+      <rect x="56" y="0" width="24" height="24" rx="3"/><rect x="61" y="5" width="14" height="14" fill="#18221e"/><rect x="65" y="9" width="6" height="6"/>
+      <rect x="0" y="56" width="24" height="24" rx="3"/><rect x="5" y="61" width="14" height="14" fill="#18221e"/><rect x="9" y="65" width="6" height="6"/>
+      <rect x="32" y="2" width="6" height="6"/><rect x="42" y="10" width="6" height="6"/><rect x="32" y="20" width="6" height="6"/><rect x="34" y="34" width="8" height="8"/>
+      <rect x="2" y="34" width="6" height="6"/><rect x="14" y="40" width="6" height="6"/><rect x="48" y="32" width="6" height="6"/><rect x="62" y="36" width="6" height="6"/>
+      <rect x="74" y="44" width="6" height="6"/><rect x="40" y="50" width="6" height="6"/><rect x="56" y="56" width="10" height="10"/><rect x="72" y="70" width="8" height="8"/>
+      <rect x="34" y="66" width="6" height="6"/><rect x="44" y="74" width="6" height="6"/><rect x="58" y="74" width="6" height="6"/>
+    </g>
+    <rect x="18" y="140" width="84" height="26" rx="13" fill="#22a32c"/>
+    <text x="60" y="158" font-size="8" font-weight="800" fill="#fff" text-anchor="middle" font-family="Segoe UI" letter-spacing=".5">PAGAR COM PIX</text>
+    <rect x="28" y="178" width="64" height="6" rx="3" fill="#2c3a35"/><rect x="38" y="190" width="44" height="6" rx="3" fill="#2c3a35"/>
+  </svg>
+  <div class="z">
+    <div class="kicker">Simples assim</div>
+    <h1>Sem app.<br>Sem cartão.<br><em>Sem complicação.</em></h1>
+    <ul class="list" style="max-width:540px;margin-top:64px">
+      <li><span class="ck"><svg><use href="#ck"/></svg></span>Conta grátis em cerca de 1 minuto</li>
+      <li><span class="ck"><svg><use href="#ck"/></svg></span>Valor do kWh antes de começar</li>
+      <li><span class="ck"><svg><use href="#ck"/></svg></span>Comprovante direto no celular</li>
+    </ul>
+  </div>
+  <div class="foot"><img src="assets/logo-branco.png"><div class="url">aveltrim.com.br<small>Fone (54) 98143-4560</small></div></div>
+  <div class="bar"></div>
+</section>
+
+<!-- 04 · Condomínio -->
+<section class="post" id="p4">
+  <svg class="art" style="right:40px;bottom:190px;width:430px;opacity:.95" viewBox="0 0 200 240">
+    <rect x="20" y="30" width="110" height="200" rx="6" fill="#18221e" stroke="#2c3a35" stroke-width="3"/>
+    <g fill="#2c3a35">
+      <rect x="36" y="48" width="22" height="22" rx="3"/><rect x="66" y="48" width="22" height="22" rx="3"/><rect x="96" y="48" width="22" height="22" rx="3"/>
+      <rect x="36" y="82" width="22" height="22" rx="3"/><rect x="66" y="82" width="22" height="22" rx="3" fill="#43c94a" opacity=".6"/><rect x="96" y="82" width="22" height="22" rx="3"/>
+      <rect x="36" y="116" width="22" height="22" rx="3" fill="#43c94a" opacity=".6"/><rect x="66" y="116" width="22" height="22" rx="3"/><rect x="96" y="116" width="22" height="22" rx="3"/>
+      <rect x="36" y="150" width="22" height="22" rx="3"/><rect x="66" y="150" width="22" height="22" rx="3"/><rect x="96" y="150" width="22" height="22" rx="3" fill="#43c94a" opacity=".6"/>
+    </g>
+    <rect x="58" y="190" width="34" height="40" rx="3" fill="#0e1412"/>
+    <rect x="148" y="120" width="40" height="80" rx="10" fill="#f3f5f4"/>
+    <rect x="155" y="130" width="26" height="18" rx="3" fill="#0e1412"/>
+    <path d="M161 158l6-0 -3 8h6l-9 12 2-9h-5z" fill="#22a32c"/>
+    <path d="M168 200c0 18-12 26-30 30" fill="none" stroke="#43c94a" stroke-width="4" stroke-linecap="round"/>
+    
+  </svg>
+  <div class="z">
+    <div class="kicker">Condomínios</div>
+    <h1>Recarga na<br>garagem do<br><em>condomínio.</em></h1>
+    <ul class="list" style="max-width:600px">
+      <li><span class="ck"><svg><use href="#ck"/></svg></span>Cobrança individual por morador</li>
+      <li><span class="ck"><svg><use href="#ck"/></svg></span>Ideal para recarga noturna</li>
+      <li><span class="ck"><svg><use href="#ck"/></svg></span>Só libera com pagamento garantido</li>
+    </ul>
+    <span class="tag">Carregador AC · Tipo 2</span>
+  </div>
+  <div class="foot"><img src="assets/logo-branco.png"><div class="url">aveltrim.com.br<small>Fone (54) 98143-4560</small></div></div>
+  <div class="bar"></div>
+</section>
+
+<!-- 05 · Comércio -->
+<section class="post" id="p5">
+  <svg class="leaf"><use href="#leafs"/></svg>
+  <div class="z">
+    <div class="kicker">Comércios e estacionamentos</div>
+    <h1>Transforme vagas<br>em <em>pontos de<br>recarga.</em></h1>
+    <p class="lead">Lojas, hotéis, restaurantes e estacionamentos que recebem carro elétrico ganham um motivo a mais para o cliente ficar.</p>
+    <div class="grid6" style="grid-template-columns:1fr 1fr 1fr;margin-top:56px">
+      <div class="tile"><svg viewBox="0 0 24 24"><use href="#bolt"/></svg><b>Pix automático</b><span>Crédito na hora</span></div>
+      <div class="tile"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="#43c94a" stroke-width="2.4"/><path d="M12 7v5l3 2" fill="none" stroke="#43c94a" stroke-width="2.4" stroke-linecap="round"/></svg><b>Tarifa por horário</b><span>Você define as faixas</span></div>
+      <div class="tile"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="3" fill="none" stroke="#43c94a" stroke-width="2.4"/><path d="M10 9v6M14 9v6" stroke="#43c94a" stroke-width="2.4" stroke-linecap="round"/></svg><b>Taxa de ociosidade</b><span>A vaga não fica presa</span></div>
+    </div>
+  </div>
+  <div class="foot"><img src="assets/logo-branco.png"><div class="url">aveltrim.com.br<small>Fone (54) 98143-4560</small></div></div>
+  <div class="bar"></div>
+</section>
+
+<!-- 06 · DC rápida -->
+<section class="post" id="p6">
+  <svg class="art" style="right:-60px;top:250px;width:560px;opacity:.16" viewBox="0 0 24 24"><use href="#bolt"/></svg>
+  <div class="z">
+    <div class="kicker">Recarga rápida DC</div>
+    <h1>Para quem<br><em>não pode parar.</em></h1>
+    <span class="tag">DC · CCS2 · Alta potência</span>
+    <ul class="list" style="margin-top:56px">
+      <li><span class="ck"><svg><use href="#ck"/></svg></span>Mais recargas por dia na mesma vaga</li>
+      <li><span class="ck"><svg><use href="#ck"/></svg></span>Monitoramento em tempo real</li>
+      <li><span class="ck"><svg><use href="#ck"/></svg></span>Suporte remoto</li>
+    </ul>
+    <div style="display:flex;gap:18px;margin-top:56px">
+      <span class="tag" style="margin:0;background:none">Rodovias</span><span class="tag" style="margin:0;background:none">Postos</span><span class="tag" style="margin:0;background:none">Frotas</span>
+    </div>
+  </div>
+  <div class="foot"><img src="assets/logo-branco.png"><div class="url">loja.aveltrim.com.br<small>Fone (54) 98143-4560</small></div></div>
+  <div class="bar"></div>
+</section>
+
+<!-- 07 · White label -->
+<section class="post" id="p7">
+  <svg class="leaf"><use href="#leafs"/></svg>
+  <div class="z">
+    <div class="kicker">Sistema Aveltrim</div>
+    <h1 style="font-size:78px">Sua rede de recarga.<br><em>Com a sua marca.</em></h1>
+    <div class="grid6" style="margin-top:40px;gap:18px">
+      <div class="tile"><svg viewBox="0 0 24 24"><path d="M4 20l4-12 4 6 3-4 5 10z" fill="none" stroke="#43c94a" stroke-width="2.2" stroke-linejoin="round"/></svg><b>Sua marca</b><span>Nome, logo e cores no app, e-mails e comprovantes</span></div>
+      <div class="tile"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="#43c94a" stroke-width="2.2"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" fill="none" stroke="#43c94a" stroke-width="2"/></svg><b>Seu domínio</b><span>App no seu endereço, com HTTPS</span></div>
+      <div class="tile"><svg viewBox="0 0 24 24"><use href="#bolt"/></svg><b>Pix na sua conta</b><span>Pagamentos pelo seu Mercado Pago</span></div>
+      <div class="tile"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3" fill="none" stroke="#43c94a" stroke-width="2.2"/><path d="M5 6v12c0 1.7 3 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3 3 7 3s7-1.3 7-3" fill="none" stroke="#43c94a" stroke-width="2.2"/></svg><b>Dados separados</b><span>Instalação e banco de dados próprios</span></div>
+      <div class="tile"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" fill="none" stroke="#43c94a" stroke-width="2.4" stroke-linecap="round"/></svg><b>Gestão completa</b><span>Carregadores, clientes, relatórios e nota fiscal</span></div>
+      <div class="tile"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v5h-5" fill="none" stroke="#43c94a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Sempre atualizado</b><span>Melhorias contínuas da Aveltrim</span></div>
+    </div>
+  </div>
+  <div class="foot"><img src="assets/logo-branco.png"><div class="url">aveltrim.com.br<small>Fone (54) 98143-4560</small></div></div>
+  <div class="bar"></div>
+</section>
+
+<!-- 08 · Suporte remoto -->
+<section class="post" id="p8">
+  <svg class="art" style="right:60px;top:100px;width:300px;opacity:.9" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="46" fill="none" stroke="#22a32c" stroke-width="2" opacity=".35"/>
+    <circle cx="50" cy="50" r="34" fill="none" stroke="#22a32c" stroke-width="2" opacity=".6"/>
+    <circle cx="50" cy="50" r="22" fill="#22a32c"/>
+    <rect x="42" y="38" width="16" height="13" rx="3" fill="none" stroke="#fff" stroke-width="3"/>
+    <path d="M45 38v-4a5 5 0 0 1 10 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="50" cy="45" r="2" fill="#fff"/>
+  </svg>
+  <div class="z">
+    <div class="kicker">Suporte remoto</div>
+    <h1>Cabo travado?<br><em>A gente resolve<br>à distância.</em></h1>
+    <ul class="list" style="margin-top:60px">
+      <li><span class="ck"><svg><use href="#ck"/></svg></span>Destravar cabo e reiniciar remotamente</li>
+      <li><span class="ck"><svg><use href="#ck"/></svg></span>Compatível com OCPP 1.6</li>
+      <li><span class="ck"><svg><use href="#ck"/></svg></span>Senha individual por equipamento</li>
+      <li><span class="ck"><svg><use href="#ck"/></svg></span>Portal do proprietário com relatórios</li>
+    </ul>
+  </div>
+  <div class="foot"><img src="assets/logo-branco.png"><div class="url">aveltrim.com.br<small>Fone (54) 98143-4560</small></div></div>
+  <div class="bar"></div>
+</section>
+
+<!-- 09 · Calculadora -->
+<section class="post" id="p9">
+  <svg class="leaf"><use href="#leafs"/></svg>
+  <div class="z">
+    <div class="kicker">Para investidores</div>
+    <h1>Quanto um<br>eletroposto<br><em>pode render?</em></h1>
+    <p class="lead">Simule receita mensal, custo de energia e o que sobra, em poucos cliques, na calculadora gratuita da Aveltrim.</p>
+    <div style="margin-top:50px;padding:36px 40px 30px;border-radius:30px;background:rgba(255,255,255,.045);border:2px solid var(--line);display:flex;align-items:flex-end;gap:26px;height:250px">
+      <div style="flex:1;height:30%;border-radius:12px 12px 4px 4px;background:#2c3a35"></div>
+      <div style="flex:1;height:45%;border-radius:12px 12px 4px 4px;background:#2c3a35"></div>
+      <div style="flex:1;height:55%;border-radius:12px 12px 4px 4px;background:#1d6e25"></div>
+      <div style="flex:1;height:70%;border-radius:12px 12px 4px 4px;background:#22a32c"></div>
+      <div style="flex:1;height:100%;border-radius:12px 12px 4px 4px;background:linear-gradient(#43c94a,#22a32c)"></div>
+    </div>
+    <div class="cta">Acesse a calculadora <svg><use href="#arrow"/></svg></div>
+  </div>
+  <div class="foot"><img src="assets/logo-branco.png"><div class="url">aveltrim.com.br/calculadora<small>Fone (54) 98143-4560</small></div></div>
+  <div class="bar"></div>
+</section>
+
+<!-- 10 · Loja -->
+<section class="post" id="p10">
+  <svg class="art" style="right:56px;top:96px;width:250px" viewBox="0 0 80 130">
+    <rect x="8" y="4" width="64" height="100" rx="14" fill="#f3f5f4"/>
+    <rect x="18" y="16" width="44" height="30" rx="5" fill="#0e1412"/>
+    <path d="M42 21l-9 12h7l-2 8 9-12h-7z" fill="#43c94a"/>
+    <circle cx="40" cy="70" r="12" fill="none" stroke="#22a32c" stroke-width="4"/>
+    <circle cx="40" cy="70" r="4" fill="#22a32c"/>
+    <path d="M40 104c0 14 10 20 30 22" fill="none" stroke="#43c94a" stroke-width="5" stroke-linecap="round"/>
+  </svg>
+  <div class="z">
+    <div class="kicker">Loja Aveltrim</div>
+    <h1>Seu carregador<br><em>está aqui.</em></h1>
+    <p class="lead" style="max-width:640px">Carregadores para veículos elétricos: para casa, condomínio, comércio e recarga rápida.</p>
+    <ul class="list">
+      <li><span class="ck"><svg><use href="#ck"/></svg></span>Pague com Pix ou cartão</li>
+      <li><span class="ck"><svg><use href="#ck"/></svg></span>Pronta entrega, pré-venda e sob encomenda</li>
+      <li><span class="ck"><svg><use href="#ck"/></svg></span>7 dias para desistir, com frete por nossa conta</li>
+      <li><span class="ck"><svg><use href="#ck"/></svg></span>Análise técnica gratuita</li>
+    </ul>
+    <div class="cta">loja.aveltrim.com.br <svg><use href="#arrow"/></svg></div>
+  </div>
+  <div class="foot"><img src="assets/logo-branco.png"><div class="url">loja.aveltrim.com.br<small>Fone (54) 98143-4560</small></div></div>
+  <div class="bar"></div>
+</section>
+
+<script>
+  var n = (location.hash || "#1").slice(1);
+  var el = document.getElementById("p" + n) || document.getElementById("p1");
+  el.classList.add("on");
+</script>
+</body>
+</html>
