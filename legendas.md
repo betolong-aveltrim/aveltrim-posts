@@ -1,10 +1,7 @@
-# Aveltrim · 10 posts (1 por dia)
+# Aveltrim · agenda de posts (foco em venda de carregador)
 
-Formato: 1080 x 1350 (retrato do feed do Instagram). Artes atuais (com fotos reais): pasta `v2/png/`.
-Agendado no Buffer (Instagram aveltrim) às 18h, de 28/11 a 07/12. Nenhum post mostra preço.
-
-Hashtags fixas (podem ir no primeiro comentário):
-#Aveltrim #CarroEletrico #VeiculoEletrico #Eletroposto #MobilidadeEletrica #RecargaVeicular #EnergiaLimpa
+Formato: 1080 x 1350 (retrato do feed do Instagram). Artes com fotos reais: pasta `v2/png/`.
+Agendado no Buffer (Instagram aveltrim), todo dia às 18h, de 28/11 a 07/12. Nenhum post mostra preço.
 
 ---
 
@@ -19,58 +16,65 @@ Enquanto o cliente recarrega, a tela trabalha por você:
 Seu eletroposto com mais uma fonte de receita.
 Quer saber mais? 📞 (54) 98143-4560 · 🌐 aveltrim.com.br
 
-(hashtags: troque #EnergiaLimpa por #MidiaDigital)
+#Aveltrim #CarroEletrico #VeiculoEletrico #Eletroposto #MobilidadeEletrica #RecargaVeicular #MidiaDigital
 
 ---
 
-## Dom 29/11 · `v2/png/dia-02.png` · Recarga com Pix em 3 passos
-Carregar o carro elétrico ficou simples assim:
+## Dom 29/11 · `v2/png/venda-ac-ou-dc.png` · AC ou DC
+AC ou DC? A Aveltrim tem o carregador certo para você. 🔌⚡
 
-1️⃣ Leia o QR Code do carregador
-2️⃣ Escolha o conector
-3️⃣ Pague com Pix e acompanhe energia e valor ao vivo pelo celular
+🏠 AC Tipo 2: para casa e condomínio. Ideal para recarregar durante a noite.
+🛣️ DC CCS2: para comércio, rodovias e frotas. Recarga rápida, com alta potência.
 
-No fim, o comprovante chega na hora. Sem baixar app.
-🌐 aveltrim.com.br
+Ficou em dúvida? A gente ajuda a escolher.
+🛒 loja.aveltrim.com.br · 📞 (54) 98143-4560
+
+#Aveltrim #CarregadorVeicular #CarroEletrico #VeiculoEletrico #Eletroposto #MobilidadeEletrica
 
 ---
 
-## Seg 30/11 · `v2/png/dia-03.png` · Sem app, sem cartão
-Sem app. Sem cartão. Sem complicação. ✅
+## Seg 30/11 · `v2/png/venda-wallbox-casa.png` · Carregador para casa
+Carregue o seu carro elétrico em casa, enquanto você dorme. 🌙🔌
 
-✔️ Conta grátis em cerca de 1 minuto
-✔️ Você vê o valor do kWh antes de começar
-✔️ Comprovante direto no celular
+Carregador Aveltrim AC Tipo 2 para garagem e condomínio:
+✔️ Venda e instalação
+✔️ Pague com Pix ou cartão na loja
+✔️ Pronta entrega, pré-venda e sob encomenda
 
-Recarga do jeito que deveria ser: rápida e transparente.
-🌐 aveltrim.com.br
+Acorde com o carro pronto para o dia.
+🛒 loja.aveltrim.com.br · 📞 (54) 98143-4560
+
+#Aveltrim #CarregadorVeicular #Wallbox #CarroEletrico #VeiculoEletrico #MobilidadeEletrica
 
 ---
 
 ## Ter 01/12 · `v2/png/dia-04.png` · Condomínios
-Morador com carro elétrico no prédio? A Aveltrim resolve. 🏢⚡
+Leve carregador para o seu condomínio. 🏢⚡
 
-Com o carregador AC Tipo 2 para condomínios:
+Carregador Aveltrim AC Tipo 2, com cobrança por morador:
 ✔️ Cada morador paga pelo que usa
-✔️ Ideal para recarregar durante a noite
-✔️ O carregador só libera com pagamento garantido
+✔️ Ideal para recarga noturna
+✔️ Só libera com pagamento garantido
 
-Síndico e administradora: chama a gente.
-📞 (54) 98143-4560 · 🌐 aveltrim.com.br
+Síndico e administradora: peçam seu orçamento.
+📞 (54) 98143-4560 · 🛒 loja.aveltrim.com.br
+
+#Aveltrim #CarregadorVeicular #Condominio #CarroEletrico #VeiculoEletrico #MobilidadeEletrica
 
 ---
 
-## Qua 02/12 · `v2/png/dia-05.png` · Comércios e estacionamentos
-Transforme vagas em pontos de recarga. 🅿️⚡
+## Qua 02/12 · `v2/png/dia-05.png` · Carregador para o seu negócio
+Carregador para o seu negócio. 🅿️⚡
 
-Lojas, hotéis, restaurantes e estacionamentos que oferecem recarga atraem um público novo, e esse cliente fica mais tempo.
+Lojas, hotéis, restaurantes e estacionamentos com carregador atraem quem dirige carro elétrico, e esse cliente fica mais tempo.
 
-✔️ Cobrança automática por Pix, com crédito na hora
-✔️ Tarifa por horário, definida por você
-✔️ Taxa de ociosidade para a vaga não ficar presa
+✔️ Carregadores AC e DC
+✔️ Venda e instalação
+✔️ Cobrança automática por Pix
 
-Quer levar recarga para o seu negócio?
-📞 (54) 98143-4560 · 🌐 aveltrim.com.br
+Peça seu orçamento: 📞 (54) 98143-4560 · 🛒 loja.aveltrim.com.br
+
+#Aveltrim #CarregadorVeicular #Eletroposto #CarroEletrico #VeiculoEletrico #MobilidadeEletrica
 
 ---
 
@@ -85,45 +89,47 @@ Carregadores DC com conector CCS2 e alta potência, para rodovias, postos e frot
 Conheça os modelos na loja.
 🛒 loja.aveltrim.com.br · 📞 (54) 98143-4560
 
----
-
-## Sex 04/12 · `v2/png/dia-07.png` · Sistema white label
-Sua rede de recarga. Com a sua marca. 💚
-
-Com o Sistema Aveltrim você opera eletropostos com o seu nome:
-🎨 Seu logo e suas cores no app, e-mails e comprovantes
-🌐 App no seu próprio domínio
-💸 Pix direto na sua conta Mercado Pago
-🗄️ Instalação e dados separados
-📊 Gestão de carregadores, clientes, relatórios e nota fiscal
-🔄 Melhorias contínuas
-
-Fale com a gente: 📞 (54) 98143-4560
+#Aveltrim #CarroEletrico #VeiculoEletrico #Eletroposto #MobilidadeEletrica #RecargaVeicular #EnergiaLimpa
 
 ---
 
-## Sáb 05/12 · `v2/png/dia-08.png` · Suporte remoto
-Cabo travado? A gente resolve à distância. 🔓
+## Sex 04/12 · `v2/png/venda-producao.png` · Direto da produção
+Direto da linha de produção: carregadores com a marca Aveltrim. 🏭⚡
 
-Com a Aveltrim, o dono do eletroposto tem:
-✔️ Destravamento de cabo e reinício remoto
-✔️ Compatibilidade com OCPP 1.6
-✔️ Senha individual por equipamento
-✔️ Portal do proprietário com relatórios por carregador
+Equipamentos para casa, condomínio, comércio e recarga rápida.
+✔️ Pronta entrega
+✔️ Pré-venda
+✔️ Sob encomenda
 
-Seu ponto de recarga sempre funcionando.
-🌐 aveltrim.com.br · 📞 (54) 98143-4560
+Garanta o seu: 🛒 loja.aveltrim.com.br · 📞 (54) 98143-4560
+
+#Aveltrim #CarregadorVeicular #CarroEletrico #VeiculoEletrico #Eletroposto #MobilidadeEletrica
 
 ---
 
-## Dom 06/12 · `v2/png/dia-09.png` · Calculadora
-Quanto um eletroposto pode render? 📈
+## Sáb 05/12 · `v2/png/venda-testado.png` · Testado na fábrica
+Testado na fábrica antes de chegar até você. 🔧✅
 
-Use a calculadora gratuita da Aveltrim e simule em poucos cliques a receita mensal, o custo de energia e o que sobra.
+Cada carregador Aveltrim sai testado. E depois da compra você continua com a gente:
+✔️ Análise técnica gratuita
+✔️ Conserto em até 30 dias
+✔️ 7 dias para desistir, com frete de devolução por nossa conta
 
-👉 aveltrim.com.br/calculadora
+Compra segura: 🛒 loja.aveltrim.com.br · 📞 (54) 98143-4560
 
-Ficou com dúvida? 📞 (54) 98143-4560
+#Aveltrim #CarregadorVeicular #CarroEletrico #VeiculoEletrico #Eletroposto #MobilidadeEletrica
+
+---
+
+## Dom 06/12 · `v2/png/venda-inspecao.png` · Inspeção de qualidade
+Conferido um a um. Pronto para instalar. 🔍
+
+Nossa equipe inspeciona cada carregador antes do envio, para ele chegar funcionando e pronto para a instalação.
+
+Carregadores AC para casa e condomínio. DC para recarga rápida.
+Peça seu orçamento: 📞 (54) 98143-4560 · 🛒 loja.aveltrim.com.br
+
+#Aveltrim #CarregadorVeicular #CarroEletrico #VeiculoEletrico #Eletroposto #MobilidadeEletrica
 
 ---
 
@@ -138,3 +144,5 @@ Na Loja Aveltrim você encontra carregadores para casa, condomínio, comércio e
 ✔️ Análise técnica gratuita
 
 🛒 loja.aveltrim.com.br · 📞 (54) 98143-4560
+
+#Aveltrim #CarroEletrico #VeiculoEletrico #Eletroposto #MobilidadeEletrica #RecargaVeicular #EnergiaLimpa
