@@ -8,17 +8,18 @@ Hashtags fixas (podem ir no primeiro comentário):
 
 ---
 
-## Dia 01 · Dom 29/11 · `dia-01.png` · Apresentação
-Prazer, somos a Aveltrim. ⚡🌱
-Energia que move o amanhã.
+## Sáb 28/11 · `v2/png/novo-tela-publicitaria.png` · Lançamento: carregador com tela publicitária
+Lançamento Aveltrim: carregador com tela publicitária. 📺⚡
 
-Aqui você encontra:
-🔌 Recarga de carro elétrico com Pix
-🏠 Carregadores para casa, condomínio e negócio
-💻 Sistema completo para quem quer ter a própria rede de recarga
+Enquanto o cliente recarrega, a tela trabalha por você:
+✔️ Divulgue a sua marca, ofertas e serviços
+✔️ Venda espaços de anúncio para empresas da região
+✔️ Ganhe com a recarga e com a publicidade
 
-Siga o perfil e acompanhe tudo sobre mobilidade elétrica.
-🌐 aveltrim.com.br · 📞 (54) 98143-4560
+Seu eletroposto com mais uma fonte de receita.
+Quer saber mais? 📞 (54) 98143-4560 · 🌐 aveltrim.com.br
+
+(hashtags: troque #EnergiaLimpa por #MidiaDigital)
 
 ---
 
