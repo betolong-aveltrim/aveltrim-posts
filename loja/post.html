@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face{font-family:"Bahn";src:local("Bahnschrift"),url("file:///C:/Windows/Fonts/bahnschrift.ttf");font-weight:300 700;font-stretch:75% 100%}
+  :root{--ink:#101513;--paper:#f1f0ea;--g:#1f9d2c;--g2:#3ec44b;--mut:#5d645f}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1080px;height:1350px;overflow:hidden;background:#000}
+  body{font-family:"Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  .post{display:none;position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--paper);color:var(--ink)}
+  .post.on{display:block}
+  .dark{background:var(--ink);color:#fff}
+  .hd{font-family:"Bahn";font-stretch:75%;font-weight:700;text-transform:uppercase;line-height:.96;letter-spacing:-.005em}
+  .hd em{font-style:normal;color:var(--g)}
+  .dark .hd em{color:var(--g2)}
+  .tag{font-family:"Bahn";font-weight:600;font-size:24px;letter-spacing:.22em;text-transform:uppercase;color:var(--g)}
+  .dark .tag{color:#fff}
+  .tag i{display:inline-block;width:10px;height:10px;background:var(--g);margin-right:14px;vertical-align:2px}
+  .dark .tag i{background:var(--g2)}
+  .txt{font-size:28px;line-height:1.4;color:#3a403c}
+  .dark .txt{color:#c9cfcb}
+  .foot{position:absolute;left:72px;right:72px;bottom:56px;display:flex;justify-content:space-between;align-items:center;font-family:"Bahn";font-weight:600;font-size:24px;letter-spacing:.08em;text-transform:uppercase;z-index:5}
+  .foot::before{content:"";position:absolute;left:0;right:0;top:-22px;height:1px;background:currentColor;opacity:.35}
+  .logo{position:absolute;z-index:5;right:72px;top:64px;height:84px}
+  .pr{position:absolute;mix-blend-mode:multiply;object-fit:contain;filter:brightness(1.09) contrast(1.06)}
+  .rule{display:flex;flex-wrap:wrap;gap:12px 34px;font-family:"Bahn";font-weight:600;font-size:27px;letter-spacing:.06em;text-transform:uppercase}
+  .rule span::before{content:"— ";color:var(--g)}
+  .dark .rule span::before{color:var(--g2)}
+  .kw{font-family:"Bahn";font-stretch:75%;font-weight:700;line-height:.8}
+  .kw small{font-size:.38em;margin-left:.08em}
+  .badge{display:inline-block;font-family:"Bahn";font-weight:700;font-size:23px;letter-spacing:.14em;text-transform:uppercase;padding:9px 16px;background:var(--ink);color:#fff}
+  .cap{font-family:"Bahn";font-weight:600;font-size:23px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .cap b{display:block;font-stretch:75%;font-weight:700;font-size:64px;letter-spacing:0;color:var(--ink);line-height:1}
+  .step{display:flex;gap:30px;align-items:baseline;padding:40px 0;border-top:1px solid rgba(255,255,255,.2)}
+  .step b{font-family:"Bahn";font-stretch:75%;font-weight:700;font-size:96px;line-height:.8;color:var(--g2);width:62px}
+  .step span{font-size:40px;font-weight:600;line-height:1.25}
+  .step small{display:block;font-weight:400;font-size:28px;color:#aab2ad;margin-top:4px}
+</style>
+</head>
+<body>
+
+<!-- 1 · Catálogo: de 7 a 240 kW -->
+<section class="post" id="p1">
+  <img class="logo" src="../assets/logo-cor.png">
+  <div style="position:absolute;left:72px;top:72px;right:300px">
+    <div class="tag"><i></i>Loja Aveltrim</div>
+    <h1 class="hd" style="font-size:150px;margin-top:22px">De 7 a<br><em>240 kW.</em></h1>
+  </div>
+  <img class="pr" src="fotos/p17.png" style="left:40px;top:560px;width:300px;height:400px">
+  <img class="pr" src="fotos/p13.png" style="left:330px;top:440px;width:420px;height:540px">
+  <img class="pr" src="fotos/p8.png" style="left:690px;top:470px;width:380px;height:500px">
+  <div style="position:absolute;left:72px;right:72px;top:1010px;display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:20px;text-align:center">
+    <div class="cap"><b>Parede</b>7 a 80 kW</div>
+    <div class="cap"><b>Piso</b>60 a 120 kW</div>
+    <div class="cap"><b>240 kW</b>alta potência</div>
+  </div>
+  <div style="position:absolute;left:72px;right:72px;top:1150px"><p class="txt" style="text-align:center">10 modelos para casa, comércio e eletroposto. Tem até com painel de LED.</p></div>
+  <div class="foot"><span>loja.aveltrim.com.br</span><span>(54) 98143-4560</span></div>
+</section>
+
+<!-- 2 · 7 kW AC parede -->
+<section class="post" id="p2">
+  <img class="pr" src="fotos/p17.png" style="right:-40px;top:230px;width:640px;height:860px">
+  <div style="position:absolute;left:72px;top:72px;width:520px">
+    <div class="tag"><i></i>Carregador AC · Parede</div>
+    <div class="kw" style="font-size:330px;margin-top:40px">7<small>kW</small></div>
+    <h1 class="hd" style="font-size:84px;margin-top:36px">Para casa<br>e <em>comércio.</em></h1>
+    <div class="rule" style="flex-direction:column;gap:12px;margin-top:44px"><span>Conector Tipo 2</span><span>Leitor de cartão</span><span>Tela no equipamento</span></div>
+  </div>
+  <div style="position:absolute;left:72px;bottom:150px"><span class="badge">Pré-venda aberta</span></div>
+  <div class="foot"><span>loja.aveltrim.com.br</span><span>(54) 98143-4560</span></div>
+</section>
+
+<!-- 3 · DC de parede 20 e 40 kW -->
+<section class="post" id="p3">
+  <img class="logo" src="../assets/logo-cor.png">
+  <div style="position:absolute;left:72px;top:72px;right:300px">
+    <div class="tag"><i></i>Carregador DC · Parede</div>
+    <h1 class="hd" style="font-size:112px;margin-top:22px">Recarga rápida.<br><em>Na parede.</em></h1>
+  </div>
+  <img src="fotos/p6.png" style="position:absolute;left:72px;top:380px;width:458px;height:590px;object-fit:cover;object-position:50% 22%;border-radius:6px">
+  <img src="fotos/p7.png" style="position:absolute;left:550px;top:380px;width:458px;height:590px;object-fit:cover;object-position:50% 35%;border-radius:6px">
+  <div style="position:absolute;left:72px;right:72px;top:1000px;display:grid;grid-template-columns:1fr 1fr;gap:20px">
+    <div class="cap"><b>20 kW</b>1 conector CCS</div>
+    <div class="cap"><b>40 kW</b>1 ou 2 conectores CCS</div>
+  </div>
+  <div style="position:absolute;left:72px;bottom:130px"><p class="txt" style="font-size:26px">Também em 60 e 80 kW. Ocupa pouco espaço na vaga.</p></div>
+  <div class="foot"><span>loja.aveltrim.com.br</span><span>(54) 98143-4560</span></div>
+</section>
+
+<!-- 4 · Piso 60 e 120 kW -->
+<section class="post" id="p4">
+  <div style="position:absolute;left:72px;top:72px;right:72px">
+    <div class="tag"><i></i>Carregador DC · Piso</div>
+    <h1 class="hd" style="font-size:118px;margin-top:22px">Feito para<br><em>eletroposto.</em></h1>
+  </div>
+  <img class="pr" src="fotos/p13.png" style="left:50px;top:380px;width:500px;height:640px">
+  <img class="pr" src="fotos/p15.png" style="left:540px;top:380px;width:500px;height:640px">
+  <div style="position:absolute;left:72px;right:72px;top:1040px;display:grid;grid-template-columns:1fr 1fr;gap:20px;text-align:center">
+    <div class="cap"><b>60 kW</b>2 conectores CCS2</div>
+    <div class="cap"><b>120 kW</b>2 conectores CCS2</div>
+  </div>
+  <div style="position:absolute;left:72px;right:72px;top:1160px"><div class="rule" style="justify-content:center"><span>Cabos blindados</span><span>Tela e leitor de cartão</span></div></div>
+  <div class="foot"><span>loja.aveltrim.com.br</span><span>(54) 98143-4560</span></div>
+</section>
+
+<!-- 5 · 240 kW -->
+<section class="post" id="p5">
+  <img class="pr" src="fotos/p8.png" style="right:-30px;top:330px;width:640px;height:800px">
+  <div style="position:absolute;left:72px;top:72px;width:560px">
+    <div class="tag"><i></i>Carregador DC · Piso</div>
+    <div class="kw" style="font-size:300px;margin-top:40px;color:var(--g)">240<small style="color:var(--ink)">kW</small></div>
+    <h1 class="hd" style="font-size:84px;margin-top:36px">O mais<br>potente<br>da loja.</h1>
+    <div class="rule" style="flex-direction:column;gap:12px;margin-top:40px"><span>2 conectores CCS2</span><span>Rodovias e frotas</span></div>
+  </div>
+  <div style="position:absolute;left:72px;bottom:150px"><span class="badge">Sob encomenda</span></div>
+  <div class="foot"><span>loja.aveltrim.com.br</span><span>(54) 98143-4560</span></div>
+</section>
+
+<!-- 6 · Como comprar -->
+<section class="post dark" id="p6">
+  <div style="position:absolute;left:72px;right:72px;top:72px">
+    <div class="tag"><i></i>Loja Aveltrim</div>
+    <h1 class="hd" style="font-size:128px;margin-top:22px">Comprar é<br><em>simples assim.</em></h1>
+  </div>
+  <div style="position:absolute;left:72px;right:72px;top:450px">
+    <div class="step"><b>1</b><span>Escolha o carregador<small>Veja potência, conectores e prazo. Calcule o frete pelo CEP.</small></span></div>
+    <div class="step"><b>2</b><span>Pague com Pix ou cartão<small>Em até 10x sem juros. Na pré-venda, dá para pagar uma entrada.</small></span></div>
+    <div class="step" style="border-bottom:1px solid rgba(255,255,255,.2)"><b>3</b><span>Acompanhe o pedido<small>Situação, rastreio e avisos por e-mail.</small></span></div>
+  </div>
+  <div style="position:absolute;left:72px;right:72px;bottom:150px"><div class="rule"><span>Entrega por transportadora</span><span>Ou retirada no local</span><span>Atendimento técnico no WhatsApp</span></div></div>
+  <div class="foot"><span>loja.aveltrim.com.br</span><span>(54) 98143-4560</span></div>
+</section>
+
+<script>
+  var n=(location.hash||"#1").slice(1);
+  (document.getElementById("p"+n)||document.getElementById("p1")).classList.add("on");
+</script>
+</body>
+</html>
