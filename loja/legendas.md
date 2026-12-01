@@ -5,7 +5,7 @@ Agendados no Buffer (Instagram aveltrim), às 18h, de 01/12 a 06/12, na ordem ab
 
 ---
 
-## Ter 01/12 · `png/loja-1-dezembro.png` · Bem-vindo, dezembro
+## Ter 01/12 · `png/loja-1-dezembro-40kw.png` · Bem-vindo, dezembro
 Bem-vindo, dezembro! 🎄⚡
 
 Feche o ano com o seu carregador garantido. Na Loja Aveltrim tem modelo para cada necessidade:
